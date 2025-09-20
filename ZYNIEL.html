@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 9 Months ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+      text-align: center;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      font-family: "Great Vibes", cursive;
+      color: #d6336c;
+      margin-bottom: 10px;
+    }
+
+    .divider {
+      font-size: 1.8rem;
+      color: #b02254;
+      margin: 10px 0 15px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      font-family: "Great Vibes", cursive;
+      color: #b02254;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: #d6336c;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1.1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      margin: 10px;
+    }
+
+    .btn:hover {
+      background: #b02254;
+      transform: scale(1.05);
+    }
+
+    .section {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 20px;
+      background: white;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      font-size: 1.1rem;
+      line-height: 1.7;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 1s ease, transform 1s ease;
+      display: none;
+    }
+
+    .section.show {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 1.2rem;
+      font-family: "Great Vibes", cursive;
+      color: #d6336c;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+
+    footer::after {
+      content: " ❤";
+      color: #e63946;
+      font-size: 1.4rem;
+    }
+
+    /* Polaroid slideshow */
+    .slideshow {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .polaroid {
+      background: white;
+      padding: 10px 10px 30px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      width: 250px;
+      transform: rotate(-2deg);
+      transition: transform 0.5s ease, opacity 0.5s ease;
+      opacity: 0;
+      display: none;
+    }
+
+    .polaroid.show {
+      display: block;
+      opacity: 1;
+      transform: rotate(0deg);
+    }
+
+    .polaroid img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .caption {
+      font-family: "Great Vibes", cursive;
+      font-size: 1.2rem;
+      color: #b02254;
+      margin-top: 8px;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      font-size: 20px;
+      color: #e63946;
+      animation: floatUp 6s infinite ease-in;
+      z-index: -1;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Front Page -->
+  <div id="frontpage" class="section show">
+    <h1>To My Asawa Baby</h1>
+    <div class="divider">✿ ✧ ✿</div>
+    <h2>Happy 9 Months!!</h2>
+    <button class="btn" onclick="goToSection('letter')">Click for me 💖</button>
+  </div>
+
+  <!-- Letter -->
+  <div id="letter" class="section">
+    <p>
+      Hi baby!! Happy 9th Monthsary.. I love you very much gulat ka noh umabot tayo emz. Anyways, alam ko may pinagdadaanan ka ngayon pero wag mo kalimutan na nandito lang ako palagi.
+    </p>
+    <p>
+      Didn’t I tell you na aabot tayo ng kasal?? Anyways wag ka mahiya magsabi or open up sakin because ayoko ng sinasarili mo mga problema mo, kaya nga ako nandito diba?? Para masamahan ka and maparinggan yung mga problema mo.
+    </p>
+    <p>
+      Mahal na Mahal kita kaya kapit lang okay?? I love you so much and happy monthsary ulit!!!
+    </p>
+    <p style="text-align:right; margin-top:20px;">— Niel</p>
+
+    <button class="btn" onclick="goToSection('frontpage')">Back</button>
+    <button class="btn" onclick="goToSection('gallery')">Next</button>
+  </div>
+
+  <!-- Gallery Slideshow -->
+  <div id="gallery" class="section">
+    <h2>Our Memories Together 📸</h2>
+    <div class="slideshow">
+      <div class="polaroid show">
+        <img src="6aac6d57-fbde-4a66-8ec5-6e5476789658.jpg" alt="Us 1">
+        <div class="caption">My Partner in Crime 💛</div>
+      </div>
+      <div class="polaroid">
+        <img src="070d27dc-afa1-41e8-a056-b4c93a809295.jpg" alt="Us 2">
+        <div class="caption">Always together ❤️</div>
+      </div>
+      <div class="polaroid">
+        <img src="8018d1ea-b1b4-46a4-a687-d35c926f5e1f.jpg" alt="Us 3">
+        <div class="caption">Throwback 🥹</div>
+      </div>
+      <div class="polaroid">
+        <img src="ae6307dc-7f94-41fb-b391-2b49a9f0e233.jpg" alt="Us 4">
+        <div class="caption">Graduation Moments 🎓</div>
+      </div>
+    </div>
+    <button class="btn" onclick="prevSlide()">⬅ Back</button>
+    <button class="btn" onclick="nextSlide()">Next ➡</button>
+    <br>
+    <button class="btn" onclick="goToSection('letter')">Return</button>
+  </div>
+
+  <footer>
+    made with love and care by Niel
+  </footer>
+
+  <script>
+    function goToSection(sectionId) {
+      const sections = document.querySelectorAll(".section");
+      sections.forEach(sec => sec.classList.remove("show"));
+      setTimeout(() => {
+        sections.forEach(sec => sec.style.display = "none");
+        const target = document.getElementById(sectionId);
+        target.style.display = "block";
+        setTimeout(() => target.classList.add("show"), 50);
+      }, 300);
+    }
+
+    // Slideshow logic
+    let currentIndex = 0;
+    const slides = document.querySelectorAll(".slideshow .polaroid");
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.remove("show");
+        slide.style.display = "none";
+      });
+      slides[index].style.display = "block";
+      setTimeout(() => slides[index].classList.add("show"), 50);
+    }
+
+    function nextSlide() {
+      currentIndex = (currentIndex + 1) % slides.length;
+      showSlide(currentIndex);
+    }
+
+    function prevSlide() {
+      currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+      showSlide(currentIndex);
+    }
+
+    // Floating hearts
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+      heart.innerText = "❤";
+      document.body.appendChild(heart);
+      setTimeout(() => { heart.remove(); }, 6000);
+    }
+    setInterval(createHeart, 500);
+  </script>
+</body>
+</html>
